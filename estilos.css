@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.contenedor {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    width: 700px;
+}
+
+h1 { margin-top: 0; }
+p { margin-bottom: 2px; font-weight: bold; }
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+.formulario {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background: #2c7be5;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover { background: #1a5ab3; }
+
+#resultado {
+    margin-top: 20px;
+    background: #eef;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+#errores {
+    margin-top: 10px;
+    color: red;
+}
+
+/* Estilo para los bloques de cada canal en el resultado */
+.canal-bloque {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+.canal-bloque:last-child { border-bottom: none; }

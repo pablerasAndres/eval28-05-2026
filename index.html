@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Marketing</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Calculadora Marketing</h1>
+        
+        <p>Nombre</p>
+        <input type="text" id="nombre">
+        
+        <p>Presupuesto</p>
+        <input type="number" id="presupuesto">
+
+        <div id="lista-canales">
+            <!-- Filas de canales -->
+            <div class="formulario">
+                <input type="text" id="canal1" placeholder="Canal">
+                <input type="number" id="por1" placeholder="%">
+                <input type="number" id="cpc1" placeholder="CPC">
+            </div>
+            <div class="formulario">
+                <input type="text" id="canal2" placeholder="Canal">
+                <input type="number" id="por2" placeholder="%">
+                <input type="number" id="cpc2" placeholder="CPC">
+            </div>
+            <div class="formulario">
+                <input type="text" id="canal3" placeholder="Canal">
+                <input type="number" id="por3" placeholder="%">
+                <input type="number" id="cpc3" placeholder="CPC">
+            </div>
+            <div class="formulario">
+                <input type="text" id="canal4" placeholder="Canal">
+                <input type="number" id="por4" placeholder="%">
+                <input type="number" id="cpc4" placeholder="CPC">
+            </div>
+            <div class="formulario">
+                <input type="text" id="canal5" placeholder="Canal">
+                <input type="number" id="por5" placeholder="%">
+                <input type="number" id="cpc5" placeholder="CPC">
+            </div>
+        </div>
+
+        <button id="btnCalcular">Calcular</button>
+
+        <div id="errores"></div>
+        <div id="resultado"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
